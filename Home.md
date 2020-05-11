@@ -20,7 +20,7 @@ Fig.2 Android Screen
 
 https://github.com/Leo1690/BtPedalClient
 
-It is a python app that runs over linux computers. The app receives the acceleration from the Android phone and then it emulates pressing a keyboard button if the acceleration in above a threshold.
+It is a python app that runs over linux computers. The app receives the acceleration from the Android phone and then it emulates pressing a keyboard button if the acceleration is above a threshold.
 
 ![](https://github.com/Leo1690/BtPedalClient/blob/master/wiki_images/pythonScreen.png)
 
