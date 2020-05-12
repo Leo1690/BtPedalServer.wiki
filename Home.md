@@ -1,5 +1,5 @@
 # BtPedal
-BtPedal is an Android app and a python script for Linux PC that allows you read to the motion of your legs and use the information in real time to interact with video-games.
+BtPedal is an Android app and a python script for Linux PC that allows you to read the motion of your legs and use the information in real time to interact with video-games.
 
 <img src="https://github.com/Leo1690/BtPedalClient/blob/master/wiki_images/BtPedal2.jpeg" alt="drawing" height="300"/>
 <img src="https://github.com/Leo1690/BtPedalClient/blob/master/wiki_images/BtPedal1.jpeg" alt="drawing" height="300"/>
