@@ -4,7 +4,7 @@ BtPedal is an Android app and a python script for Linux PC that allows you to re
 <img src="https://github.com/Leo1690/BtPedalClient/blob/master/wiki_images/BtPedal2.jpeg" alt="drawing" height="300"/>
 <img src="https://github.com/Leo1690/BtPedalClient/blob/master/wiki_images/BtPedal1.jpeg" alt="drawing" height="300"/>
 
-Fig.1 BtPedal test
+Fig.1 BtPedal test (video: https://www.youtube.com/watch?v=eBnzK2xKnCE)
 
 ## BtPedalServer
 
